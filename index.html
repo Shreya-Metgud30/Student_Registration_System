@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Registration System</h1>
+        <p>Register and manage student details easily</p>
+    </header>
+
+    <main>
+        <section class="form-container">
+            <h2>Student Registration</h2>
+
+            <form id="studentForm">
+                <label>Student Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label>USN</label>
+                <input type="text" id="usn" placeholder="Enter your USN" required>
+
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label>Branch</label>
+                <select id="branch" required>
+                    <option value="">Select Branch</option>
+                    <option value="CSE">Computer Science</option>
+                    <option value="CA">Computer Science and AI</option>
+                    <option value="ECE">Electronics</option>
+                    <option value="EEE">Electrical</option>
+                    <option value="ME">Mechanical</option>
+                </select>
+
+                <label>Semester</label>
+                <select id="semester" required>
+                    <option value="">Select Semester</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                </select>
+
+                <button type="submit">Register Student</button>
+            </form>
+        </section>
+
+        <section class="students-container">
+            <h2>Registered Students</h2>
+            <div id="studentList">
+                Loading students...
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
